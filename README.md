@@ -1,18 +1,30 @@
-# Welcome to React Router!
+# Gatherer
 
-A modern, production-ready template for building full-stack React applications using React Router.
+A React Router 7 Framework mode application built with TypeScript and functional programming principles.
 
-[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/remix-run/react-router-templates/tree/main/default)
+**Created**: November 9, 2025
 
 ## Features
 
-- 🚀 Server-side rendering
+- 🚀 Server-side rendering with React Router 7
 - ⚡️ Hot Module Replacement (HMR)
-- 📦 Asset bundling and optimization
+- 📦 Asset bundling and optimization with Vite
 - 🔄 Data loading and mutations
 - 🔒 TypeScript by default
 - 🎉 TailwindCSS for styling
+- 🧩 Functional programming approach
 - 📖 [React Router docs](https://reactrouter.com/)
+
+## Development Guidelines
+
+- Follow React and TypeScript best practices
+- Use React Router 7 framework conventions
+- Keep components modular and reusable
+- Prefer functional programming (FP) style for all code
+  - Use pure functions where possible
+  - Favor immutability and composition
+  - Avoid side effects and mutations
+  - Use functional React components with hooks
 
 ## Getting Started
 

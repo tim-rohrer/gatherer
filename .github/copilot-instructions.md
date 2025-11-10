@@ -11,3 +11,8 @@ This is a React Router 7 Framework mode project.
 - Follow React and TypeScript best practices
 - Use React Router 7 framework conventions
 - Keep components modular and reusable
+- Prefer functional programming (FP) style for all code
+  - Use pure functions where possible
+  - Favor immutability and composition
+  - Avoid side effects and mutations
+  - Use functional React components with hooks
