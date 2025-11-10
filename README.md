@@ -46,6 +46,20 @@ npm run dev
 
 Your application will be available at `http://localhost:5173`.
 
+## Testing
+
+Test structure:
+
+- `tests/fixtures/` - Immutable test data (users, posts, etc.)
+- `tests/mocks/` - MSW handlers for API mocking
+- `tests/utils/` - Pure helper functions
+
+Example usage:
+```typescript
+import { mockUser, mockUsers } from '@/tests/fixtures';
+import { delay, deepClone } from '@/tests/utils/test-helpers';
+```
+
 ## Building for Production
 
 Create a production build:
