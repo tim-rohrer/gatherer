@@ -16,3 +16,7 @@ This is a React Router 7 Framework mode project.
   - Favor immutability and composition
   - Avoid side effects and mutations
   - Use functional React components with hooks
+- Avoid using comments in code unless truly required for understanding
+  - Write self-documenting code with clear naming
+  - Use TypeScript types to convey intent
+  - Prefer extracting complex logic into well-named functions
