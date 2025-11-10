@@ -55,9 +55,10 @@ Test structure:
 - `tests/utils/` - Pure helper functions
 
 Example usage:
+
 ```typescript
-import { mockUser, mockUsers } from '@/tests/fixtures';
-import { delay, deepClone } from '@/tests/utils/test-helpers';
+import { mockUser, mockUsers } from '@/tests/fixtures'
+import { deepClone, delay } from '@/tests/utils/test-helpers'
 ```
 
 ## Building for Production
