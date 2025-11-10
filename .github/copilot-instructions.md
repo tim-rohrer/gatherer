@@ -3,11 +3,13 @@
 This is a React Router 7 Framework mode project.
 
 ## Project Details
+
 - **Framework**: React Router 7 (Framework mode)
 - **Project Name**: Gatherer
 - **Created**: November 9, 2025
 
 ## Development Guidelines
+
 - Follow React and TypeScript best practices
 - Use React Router 7 framework conventions
 - Keep components modular and reusable
