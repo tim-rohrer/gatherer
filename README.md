@@ -61,6 +61,10 @@ import { mockUser, mockUsers } from '@/tests/fixtures'
 import { deepClone, delay } from '@/tests/utils/test-helpers'
 ```
 
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for commit message guidelines and development workflow.
+
 ## Building for Production
 
 Create a production build:
